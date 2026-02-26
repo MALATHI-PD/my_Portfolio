@@ -1,0 +1,93 @@
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg,black, royalblue,black);
+    color: white;
+}
+html,body{
+        overflow-x: hidden;
+
+}
+header {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1 {
+    font-size: 40px;
+}
+header p {
+    font-size: 18px;
+    opacity: 0.8;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    margin: 10px 15px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #00f7ff;
+    transform: scale(1.1);
+}
+
+section {
+    max-width: 1000px;
+    margin:40px auto;
+    padding: 30px;
+    border-radius: 15px;
+    background: rgba(255, 255, 255, 0.1);
+    box-shadow: 0 4px 10px black;
+    transition: 0.3s;
+}
+
+section:hover {
+    transform: scale(1.05);
+    transition:0.1s;
+}
+
+h2 {
+    margin-bottom: 15px;
+    color: #00f7ff;
+}
+.card {
+    background: rgba(255, 255, 255, 0.15);
+    padding: 20px;
+    margin-top: 15px;
+    border-radius: 10px;
+}
+
+.card:hover {
+    background:seashell;
+    color:black;
+    transform: scale(1.03);
+    transition: 0.3s;
+
+}
+ul {
+    margin-left: 20px;
+    padding:5px;
+}
+a {
+    color: #00f7ff;
+    text-decoration: none;
+}
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    background: rgb(3, 3, 109,0.5);
+}
